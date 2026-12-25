@@ -1,0 +1,53 @@
+{
+ "origen": "LPB",
+ "aerolineas": {"IL": "Illimani Aéreo", "CD": "Cóndor del Sur", "NB": "Nube Líneas Aéreas"},
+ "ciudades": [
+  {"codigo": "LPB", "nombre": "La Paz", "utc": -4},
+  {"codigo": "CUZ", "nombre": "Cusco", "utc": -5},
+  {"codigo": "LIM", "nombre": "Lima", "utc": -5},
+  {"codigo": "SCL", "nombre": "Santiago", "utc": -3},
+  {"codigo": "EZE", "nombre": "Buenos Aires", "utc": -3},
+  {"codigo": "GRU", "nombre": "São Paulo", "utc": -3},
+  {"codigo": "BOG", "nombre": "Bogotá", "utc": -5},
+  {"codigo": "VVI", "nombre": "Santa Cruz", "utc": -4},
+  {"codigo": "UYU", "nombre": "Uyuni", "utc": -4},
+  {"codigo": "PTY", "nombre": "Panamá", "utc": -5}
+ ],
+ "rutas": [
+  {"vuelo": "IL 104", "destino": "VVI", "sale": "06:20", "minutos": 65, "vuelve": "08:40", "precio": 48, "dias": "1234567"},
+  {"vuelo": "CD 311", "destino": "CUZ", "sale": "07:05", "minutos": 75, "vuelve": "09:30", "precio": 119, "dias": "135"},
+  {"vuelo": "IL 220", "destino": "UYU", "sale": "07:40", "minutos": 55, "vuelve": "09:50", "precio": 72, "dias": "1234567"},
+  {"vuelo": "NB 512", "destino": "LIM", "sale": "09:15", "minutos": 120, "vuelve": "13:00", "precio": 146, "dias": "1234567"},
+  {"vuelo": "CD 640", "destino": "SCL", "sale": "11:30", "minutos": 215, "vuelve": "17:45", "precio": 189, "dias": "2467"},
+  {"vuelo": "NB 730", "destino": "GRU", "sale": "13:10", "minutos": 235, "vuelve": "19:20", "precio": 238, "dias": "1356"},
+  {"vuelo": "IL 118", "destino": "VVI", "sale": "15:25", "minutos": 65, "vuelve": "17:35", "precio": 52, "dias": "12345"},
+  {"vuelo": "NB 806", "destino": "BOG", "sale": "16:40", "minutos": 225, "vuelve": "21:50", "precio": 264, "dias": "247"},
+  {"vuelo": "CD 655", "destino": "EZE", "sale": "18:20", "minutos": 240, "vuelve": "23:55", "precio": 221, "dias": "1257"},
+  {"vuelo": "NB 902", "destino": "PTY", "sale": "22:45", "minutos": 290, "vuelve": "05:30", "precio": 312, "dias": "36"}
+ ],
+ "hoteles": [
+  {"ciudad": "VVI", "nombre": "Casa del Tajibo", "puntaje": 4.4, "noche": 62},
+  {"ciudad": "VVI", "nombre": "Hotel Primer Anillo", "puntaje": 3.6, "noche": 38},
+  {"ciudad": "CUZ", "nombre": "Posada Siete Escalones", "puntaje": 4.6, "noche": 71},
+  {"ciudad": "CUZ", "nombre": "Hotel Muro Inca", "puntaje": 3.9, "noche": 49},
+  {"ciudad": "UYU", "nombre": "Refugio de Sal", "puntaje": 4.7, "noche": 96},
+  {"ciudad": "UYU", "nombre": "Hostal Tren Viejo", "puntaje": 3.5, "noche": 27},
+  {"ciudad": "LIM", "nombre": "Hotel Malecón Alto", "puntaje": 4.5, "noche": 104},
+  {"ciudad": "LIM", "nombre": "Residencial Garúa", "puntaje": 3.8, "noche": 46},
+  {"ciudad": "SCL", "nombre": "Hotel Cordillera Clara", "puntaje": 4.3, "noche": 98},
+  {"ciudad": "SCL", "nombre": "Casa Mapocho Sur", "puntaje": 3.9, "noche": 57},
+  {"ciudad": "GRU", "nombre": "Hotel Garoa", "puntaje": 4.2, "noche": 88},
+  {"ciudad": "GRU", "nombre": "Pousada Jacarandá", "puntaje": 4.0, "noche": 54},
+  {"ciudad": "BOG", "nombre": "Hotel Páramo", "puntaje": 4.5, "noche": 79},
+  {"ciudad": "BOG", "nombre": "Casa de la Neblina", "puntaje": 4.1, "noche": 52},
+  {"ciudad": "EZE", "nombre": "Hotel Adoquín", "puntaje": 4.4, "noche": 85},
+  {"ciudad": "EZE", "nombre": "Residencia Los Plátanos", "puntaje": 3.7, "noche": 43},
+  {"ciudad": "PTY", "nombre": "Hotel Dos Mares", "puntaje": 4.3, "noche": 112},
+  {"ciudad": "PTY", "nombre": "Hostal Marea Baja", "puntaje": 3.8, "noche": 48}
+ ],
+ "autos": [
+  {"nombre": "Compacto", "detalle": "4 personas, 2 maletas", "dia": 29},
+  {"nombre": "Camioneta 4x4", "detalle": "5 personas, 4 maletas", "dia": 58},
+  {"nombre": "Van", "detalle": "8 personas, 6 maletas", "dia": 74}
+ ]
+}
