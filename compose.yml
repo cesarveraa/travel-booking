@@ -1,0 +1,32 @@
+# docker compose up --build   →   http://localhost:8000/docs
+services:
+  servidor:
+    build:
+      context: .
+      dockerfile: servidor/Dockerfile
+    depends_on:
+      base: { condition: service_healthy }
+    # Solo desde esta computadora. Para usar la app en un teléfono de la misma red: ESCUCHA=0.0.0.0
+    ports: ["${ESCUCHA:-127.0.0.1}:${PUERTO:-8000}:8000"]
+    environment:
+      BASE_URL: postgresql+psycopg://travel:${CLAVE_BASE:-travel}@base/travel
+      # Con 1 crea cuentas y autos de ejemplo la primera vez. Fuera de tu computadora, EJEMPLOS=0.
+      EJEMPLOS: ${EJEMPLOS:-1}
+    restart: unless-stopped
+
+  base:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: travel
+      POSTGRES_PASSWORD: ${CLAVE_BASE:-travel}
+    volumes:
+      - datos:/var/lib/postgresql
+    healthcheck:
+      # Con -h: mientras se crea por primera vez todavía no atiende por red.
+      test: pg_isready -h 127.0.0.1 -U travel
+      interval: 3s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  datos:

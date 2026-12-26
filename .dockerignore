@@ -1,0 +1,6 @@
+*
+!datos
+!fotos/*.jpg
+!servidor/requirements.txt
+!servidor/travel
+**/__pycache__

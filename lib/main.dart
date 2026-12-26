@@ -1,23 +1,32 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 
-import 'catalogo.dart';
+import 'estado.dart';
 import 'estilo.dart';
-import 'reserva.dart';
-import 'tablero.dart';
+import 'pantallas/marco.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final agencia = Agencia(Catalogo.leer(await rootBundle.loadString('datos/viajes.json')));
-  await agencia.cargar();
-  runApp(App(agencia: agencia));
+  await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+  final estado = await Estado.abrir();
+  runApp(App(estado: estado));
+  await estado.cargar();
 }
 
 class App extends StatelessWidget {
-  const App({super.key, required this.agencia});
+  const App({super.key, required this.estado});
 
-  final Agencia agencia;
+  final Estado estado;
 
   @override
-  Widget build(BuildContext context) => MaterialApp(title: 'Travel Booking', debugShowCheckedModeBanner: false, theme: Estilo.tema(), home: Tablero(agencia: agencia));
+  Widget build(BuildContext context) => MaterialApp(
+    title: 'Travel Booking',
+    debugShowCheckedModeBanner: false,
+    theme: Estilo.tema(),
+    locale: const Locale('es'),
+    supportedLocales: const [Locale('es')],
+    localizationsDelegates: GlobalMaterialLocalizations.delegates,
+    home: Marco(estado: estado),
+  );
 }

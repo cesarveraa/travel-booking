@@ -29,7 +29,11 @@ class Asientos extends StatelessWidget {
                 Column(
                   children: [
                     for (final (i, c) in columnas.split('').indexed) ...[
-                      if (i == 3) SizedBox(height: 24, child: Center(child: Text('$f', style: const TextStyle(fontSize: 13, height: 1)))),
+                      if (i == 3)
+                        SizedBox(
+                          height: 24,
+                          child: Center(child: Text('$f', style: const TextStyle(fontSize: 13, height: 1))),
+                        ),
                       _asiento('$f$c'),
                     ],
                   ],
@@ -62,10 +66,19 @@ class Asientos extends StatelessWidget {
             height: 35,
             alignment: Alignment.center,
             decoration: BoxDecoration(
-              color: ocupado ? const Color(0xFF8E9BB3) : mio ? Estilo.azul : Colors.white,
+              color: ocupado
+                  ? const Color(0xFF8E9BB3)
+                  : mio
+                  ? Estilo.azul
+                  : Colors.white,
               borderRadius: const BorderRadius.horizontal(left: Radius.circular(4), right: Radius.circular(11)),
             ),
-            child: ocupado ? null : Text(a[a.length - 1], style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14, color: mio ? Colors.white : Estilo.noche)),
+            child: ocupado
+                ? null
+                : Text(
+                    a[a.length - 1],
+                    style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14, color: mio ? Colors.white : Estilo.noche),
+                  ),
           ),
         ),
       ),

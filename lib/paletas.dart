@@ -57,7 +57,10 @@ class _Pintor extends CustomPainter {
       final letra = gira ? _rueda[(letras.codeUnitAt(i) + i * 5 + (t * 22).floor()) % _rueda.length] : letras[i];
       if (letra != ' ') {
         final p = TextPainter(
-          text: TextSpan(text: letra, style: TextStyle(fontFamily: 'B612 Mono', fontWeight: FontWeight.w700, fontSize: ancho * 1.12, height: 1, color: color)),
+          text: TextSpan(
+            text: letra,
+            style: TextStyle(fontFamily: 'B612 Mono', fontWeight: FontWeight.w700, fontSize: ancho * 1.12, height: 1, color: color),
+          ),
           textDirection: TextDirection.ltr,
         )..layout();
         p.paint(c, r.center - Offset(p.width / 2, p.height / 2));

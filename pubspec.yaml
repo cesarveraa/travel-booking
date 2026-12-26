@@ -1,7 +1,7 @@
 name: travel_booking
-description: "Reserva vuelo, hotel y auto en un solo viaje."
+description: "Reserva vuelos y hoteles, y alquila autos de otras personas."
 publish_to: "none"
-version: 2.0.0+1
+version: 3.0.0+3
 
 environment:
   sdk: ^3.8.0
@@ -9,6 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.7.0
+  image_picker: ^1.2.0
   shared_preferences: ^2.3.0
 
 dev_dependencies:
@@ -20,6 +24,7 @@ flutter:
   uses-material-design: true
   assets:
     - datos/viajes.json
+    - fotos/
   fonts:
     - family: B612
       fonts:
